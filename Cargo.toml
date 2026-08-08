@@ -1,0 +1,16 @@
+[package]
+name = "msldap-ext"
+version = "0.1.0-dev"
+edition = "2021"
+license = "MIT"
+authors = ["zevs"]
+description = "Encoder/decoder for MS-ADTS LDAP extension controls (Paged Results, ExtendedDN, SDFlags, ShowDeleted, DirSync, VLV). Pure BER — no transport."
+keywords = ["ldap", "active-directory", "asn1", "ber", "control"]
+categories = ["encoding", "network-programming"]
+readme = "README.md"
+
+[dependencies]
+uuid = "1"
+thiserror = "2"
+
+[dev-dependencies]
