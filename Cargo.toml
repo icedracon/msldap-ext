@@ -2,12 +2,14 @@
 name = "msldap-ext"
 version = "0.1.0-dev"
 edition = "2021"
-license = "MIT"
 authors = ["zevs"]
-description = "Encoder/decoder for MS-ADTS LDAP extension controls (Paged Results, ExtendedDN, SDFlags, ShowDeleted, DirSync, VLV). Pure BER — no transport."
-keywords = ["ldap", "active-directory", "asn1", "ber", "control"]
-categories = ["encoding", "network-programming"]
+license = "MIT"
+repository = "https://github.com/icedracon/msldap-ext"
+documentation = "https://docs.rs/msldap-ext"
+description = "Encoder/decoder for MS-ADTS LDAP extension controls (Paged Results, ExtendedDN, SDFlags, ShowDeleted, DirSync, VLV) — pure BER, no transport"
 readme = "README.md"
+keywords = ["ldap", "active-directory", "asn1", "ber", "dirsync"]
+categories = ["encoding", "network-programming", "parser-implementations"]
 
 [dependencies]
 uuid = "1"
