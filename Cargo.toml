@@ -1,6 +1,6 @@
 [package]
 name = "msldap-ext"
-version = "0.1.0-dev"
+version = "0.1.0"
 edition = "2021"
 authors = ["zevs"]
 license = "MIT"
